@@ -1,7 +1,11 @@
 from supabase import create_client
-import streamlit as st
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
 
 def get_supabase():
-    url = st.secrets["SUPABASE_URL"]
-    key = st.secrets["SUPABASE_KEY"]
+    url = os.getenv("SUPABASE_URL")
+    key = os.getenv("SUPABASE_KEY")
+
     return create_client(url, key)
