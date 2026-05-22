@@ -1,156 +1,351 @@
 # 🌸 AI Skill Assessment Platform
 
-## 📌 Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/Streamlit-Framework-red?style=for-the-badge&logo=streamlit" />
+  <img src="https://img.shields.io/badge/Supabase-Database-green?style=for-the-badge&logo=supabase" />
+  <img src="https://img.shields.io/badge/AI-Powered-purple?style=for-the-badge" />
+</p>
 
-The AI Skill Assessment Platform is designed to help students evaluate their placement readiness by analyzing their performance across multiple skill areas.
+---
 
-Many students prepare for placements without understanding their actual strengths and weaknesses. This platform provides structured evaluation, skill gap analysis, and personalized improvement suggestions using AI-driven analytics.
+# 📌 Overview
+
+The **AI Skill Assessment Platform** helps students evaluate their placement readiness through AI-driven analytics and personalized recommendations.
+
+Students often prepare randomly without understanding:
+- their strengths,
+- weak areas,
+- readiness level,
+- or improvement roadmap.
+
+This platform solves that problem using:
+- Skill Assessments
+- Readiness Analysis
+- AI Recommendations
+- Dashboard Analytics
+- Personalized Learning Suggestions
 
 ---
 
 # 🎯 Problem Statement
 
 Students often:
-- Practice randomly without a clear roadmap
-- Do not know their weak areas
-- Lack personalized guidance for placements
-- Cannot measure their actual readiness level
 
-Our platform solves this problem by providing:
-- Skill-based assessments
-- Readiness analysis
-- Personalized recommendations
-- Learning roadmaps
+- ❌ Practice without a structured roadmap
+- ❌ Do not know their weak areas
+- ❌ Lack personalized guidance
+- ❌ Cannot measure placement readiness
+
+Our platform provides:
+
+- ✅ Skill-based assessments
+- ✅ AI-driven analysis
+- ✅ Readiness scoring
+- ✅ Personalized recommendations
+- ✅ Improvement roadmaps
 
 ---
 
 # 🚀 Features
 
 ## ✅ Coding Assessment Module
-Evaluates programming and problem-solving skills.
+Evaluates:
+- Problem-solving skills
+- Programming ability
+- Coding performance
+
+---
 
 ## ✅ Aptitude Test Module
-Analyzes logical reasoning, quantitative aptitude, and verbal ability.
+Analyzes:
+- Quantitative aptitude
+- Logical reasoning
+- Verbal ability
+
+---
 
 ## ✅ Domain Knowledge Evaluation
-Measures understanding of core technical subjects.
+Measures understanding of:
+- Core technical subjects
+- Domain-specific concepts
+
+---
 
 ## ✅ Communication Skill Assessment
-Evaluates communication-related performance metrics.
+Evaluates:
+- Communication-related metrics
+- Overall interaction performance
+
+---
 
 ## ✅ Placement Readiness Score
-Generates an overall readiness percentage based on multiple assessment categories.
+Generates:
+- Overall readiness percentage
+- Performance-based insights
+
+---
 
 ## ✅ Skill Gap Analysis
-Identifies weak areas that require improvement.
+Identifies:
+- Weak areas
+- Missing skills
+- Improvement priorities
+
+---
 
 ## ✅ AI-Based Recommendations
-Provides personalized suggestions and improvement strategies.
+Provides:
+- Personalized suggestions
+- Learning guidance
+- Preparation roadmap
+
+---
 
 ## ✅ Dashboard & Analytics
-Displays performance reports using charts and visual analytics.
+Displays:
+- Charts
+- Performance analytics
+- Readiness reports
+- Visual insights
 
 ---
 
 # 🧠 AI / Analytics Component
 
 The platform uses:
-- Scoring analysis
-- Dataset-driven evaluation
-- Performance pattern analysis
-- Recommendation logic
+
+- 📊 Scoring Analysis
+- 📈 Dataset-driven Evaluation
+- 🤖 Performance Pattern Analysis
+- 🧠 Recommendation Logic
 
 to generate:
+
 - Personalized learning suggestions
-- Improvement roadmaps
+- Skill gap analysis
 - Readiness insights
+- Improvement strategies
 
 ---
 
 # 💻 Tech Stack
 
-## Frontend
-- Streamlit
-
-## Backend
-- Python
-
-## Database
-- Supabase
-
-## Analytics / ML
-- Python Libraries
-  - Pandas
-  - NumPy
-  - Scikit-learn
-
-## Visualization
-- Charts & Dashboards
+| Category | Technologies |
+|----------|--------------|
+| Frontend | Streamlit |
+| Backend | Python |
+| Database | Supabase |
+| ML/Analytics | Pandas, NumPy, Scikit-learn |
+| Visualization | Charts & Dashboards |
 
 ---
 
 # ⚙️ System Workflow
 
-1. Student logs into the platform
+```text
+1. Student logs into platform
+        ↓
 2. Student completes assessments
-3. System stores responses in database
-4. AI/Analytics engine evaluates performance
-5. Platform generates:
-   - Skill Scores
-   - Readiness Percentage
-   - Skill Gap Analysis
-   - Personalized Suggestions
-6. Dashboard displays reports and recommendations
+        ↓
+3. Responses stored in database
+        ↓
+4. AI engine analyzes performance
+        ↓
+5. System generates:
+      • Skill Scores
+      • Readiness %
+      • Skill Gap Analysis
+      • Recommendations
+        ↓
+6. Dashboard displays analytics
+```
 
 ---
 
 # 📊 Modules
 
-- User Authentication
-- Coding Test Module
-- Aptitude Assessment
-- Communication Analysis
-- Domain Knowledge Testing
-- AI Recommendation Engine
-- Analytics Dashboard
+- 🔐 User Authentication
+- 💻 Coding Test Module
+- 🧠 Aptitude Assessment
+- 🗣️ Communication Analysis
+- 📚 Domain Knowledge Testing
+- 🤖 AI Recommendation Engine
+- 📈 Analytics Dashboard
 
 ---
 
 # 🌱 Future Scope
 
-- AI Interview Assistant
-- Resume Analyzer
-- Recruiter Dashboard
-- Personalized Career Guidance
-- College Placement Analytics
-- Real-time Performance Tracking
+- 🤖 AI Interview Assistant
+- 📄 Resume Analyzer
+- 🏢 Recruiter Dashboard
+- 🎯 Personalized Career Guidance
+- 📊 College Placement Analytics
+- ⏱️ Real-time Performance Tracking
 
 ---
 
 # 🎯 Goal
 
-To help students:
-- Understand their placement readiness
-- Identify weak areas
-- Improve skills systematically
-- Prepare smarter using personalized guidance
+Help students:
+
+- ✅ Understand placement readiness
+- ✅ Identify weak areas
+- ✅ Improve systematically
+- ✅ Prepare smarter using AI guidance
 
 ---
 
 # 📷 Sample Output
 
-- Skill Scores
-- Readiness Percentage
-- Performance Charts
-- Weak Area Identification
-- Personalized Learning Suggestions
+- 📊 Skill Scores
+- 📈 Readiness Percentage
+- 📉 Performance Charts
+- ⚠️ Weak Area Detection
+- 🎯 Personalized Suggestions
 
 ---
 
-# 🛠️ Installation
+# 🛠️ Installation & Setup
+
+## 1️⃣ Clone Repository
 
 ```bash
-git clone <repository-link>
-cd ai-skill-assessment-platform
+git clone https://github.com/your-team/student-skill-gap-analyzer.git
+cd student-skill-gap-analyzer
+```
+
+---
+
+## 2️⃣ Create Virtual Environment
+
+### 🔹 Linux / Mac
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 🔹 Windows
+
+```bash
+venv\Scripts\activate
+```
+
+---
+
+## 3️⃣ Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+---
+
+## 4️⃣ Configure Environment Variables
+
+Create a `.env` file:
+
+```env
+SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_KEY=your-anon-key
+```
+
+---
+
+## 5️⃣ Set Up Database
+
+Run the SQL schema inside the **Supabase SQL Editor**.
+
+```sql
+# Copy contents from:
+database/schema.sql
+
+# Run inside Supabase dashboard
+```
+
+---
+
+## 6️⃣ Generate Datasets
+
+```bash
+python data/create_datasets.py
+```
+
+---
+
+## 7️⃣ Seed Database
+
+```bash
+python database/seed_data.py
+```
+
+---
+
+## 8️⃣ Train ML Model
+
+```bash
+python -m ml.placement_model
+```
+
+---
+
+## 9️⃣ Run the Application
+
+```bash
 streamlit run app.py
+```
+
+Open in browser:
+
+```text
+http://localhost:8501
+```
+
+---
+
+# 📁 Project Structure
+
+```bash
+student-skill-gap-analyzer/
+│
+├── app.py
+├── requirements.txt
+├── .env
+│
+├── data/
+│   └── create_datasets.py
+│
+├── database/
+│   ├── schema.sql
+│   └── seed_data.py
+│
+├── ml/
+│   └── placement_model.py
+│
+├── config/
+├── modules/
+├── assets/
+└── README.md
+```
+
+---
+
+# 🤝 Contributors
+
+- Team Members
+- Developers
+- AI/ML Contributors
+
+---
+
+# 📜 License
+
+This project is developed for:
+
+- Educational Purposes
+- Placement Assistance
+- Skill Development
+
+---
