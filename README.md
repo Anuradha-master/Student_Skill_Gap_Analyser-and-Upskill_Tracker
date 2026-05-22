@@ -308,26 +308,58 @@ http://localhost:8501
 # 📁 Project Structure
 
 ```bash
-student-skill-gap-analyzer/
+STUDENT_SKILL_GAP_ANALYSER/
 │
 ├── app.py
 ├── requirements.txt
 ├── .env
+├── .gitignore
+│
+├── config/
+│   ├── __init__.py
+│   └── supabase_client.py
 │
 ├── data/
-│   └── create_datasets.py
+│   ├── create_datasets.py
+│   ├── job_roles.csv
+│   ├── skill_topics.csv
+│   ├── skills.csv
+│   ├── student_applications.csv
+│   ├── student_skill_scores.csv
+│   └── students.csv
 │
 ├── database/
 │   ├── schema.sql
 │   └── seed_data.py
 │
 ├── ml/
-│   └── placement_model.py
+│   ├── __init__.py
+│   ├── gap_engine.py
+│   ├── placement_model.py
+│   ├── recommender.py
+│   ├── scoring.py
+│   ├── similarity.py
+│   ├── placement_model.pkl
+│   └── scaler.pkl
 │
-├── config/
-├── modules/
-├── assets/
-└── README.md
+├── pages/
+│   ├── 1_Login.py
+│   ├── 2_Profile.py
+│   ├── 3_Skills.py
+│   ├── 4_Credentials.py
+│   ├── 5_Gap_Analysis.py
+│   ├── 6_Roadmap.py
+│   ├── 7_Tracker.py
+│   └── 8_Progress.py
+│
+├── utils/
+│   ├── __init__.py
+│   ├── auth.py
+│   ├── college_tier.py
+│   ├── domain_relevance.py
+│   └── helpers.py
+│
+└── venv/
 ```
 
 ---
